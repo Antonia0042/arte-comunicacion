@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Arte y Comunicación</title>
+    <link href="https://Antonia0042.github.io/arte-comunicacion/feed.xml" rel="self" />
+    <link href="https://Antonia0042.github.io/arte-comunicacion" />
+    <updated>2026-03-01T11:08:40-05:00</updated>
+    <author>
+        <name>Antonia Corrales García</name>
+    </author>
+    <id>https://Antonia0042.github.io/arte-comunicacion</id>
+
+    <entry>
+        <title>Composición visual</title>
+        <author>
+            <name>Antonia Corrales García</name>
+        </author>
+        <link href="https://Antonia0042.github.io/arte-comunicacion/composicion-visual.html"/>
+        <id>https://Antonia0042.github.io/arte-comunicacion/composicion-visual.html</id>
+        <media:content url="https://Antonia0042.github.io/arte-comunicacion/media/posts/1/dibujoex.png" medium="image" />
+            <category term="Composición Visual"/>
+
+        <updated>2026-02-28T20:57:32-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://Antonia0042.github.io/arte-comunicacion/media/posts/1/dibujoex.png" alt="" />
+                    Espiral del azar Esta composición está inspirada en cartas de juego. Es una mezcla entre el diseño del tarot y el póker. Maneja figuras circulares en diferentes jerarquías, siendo el centro lo más importante, debido a que en este está la única figura de color&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://Antonia0042.github.io/arte-comunicacion/media/posts/1/dibujoex.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="undefined" alt="" data-is-external-image="true"></figure>
+<p class="align-left"><em><strong>        <span style="color: #000000;">   Espiral del azar </span></strong></em></p>
+<figure class="post__image"><img  src="undefined" alt="" data-is-external-image="true"></figure><figure class="post__image"><img loading="lazy"  src="https://Antonia0042.github.io/arte-comunicacion/media/posts/1/dibujoex-2.png" alt="" width="268" height="379" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-xs.png 640w ,https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-sm.png 768w ,https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-md.png 1024w ,https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-lg.png 1366w ,https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-xl.png 1600w ,https://Antonia0042.github.io/arte-comunicacion/media/posts/1/responsive/dibujoex-2-2xl.png 1920w">   </figure>
+<p>Esta composición está inspirada en cartas de juego. Es una mezcla entre el diseño del tarot y el póker. Maneja figuras circulares en diferentes jerarquías, siendo el centro lo más importante, debido a que en este está la única figura de color negro. Las esquinas también tienen importancia al darle el toque del az y crear una especie de hilera con los espirales de las otras 2 esquinas. Como se puede percibir, la figura que predomina en esta composición es la de la espiral. Se maneja una tonalidad roja que crea diferentes dimensiones mediante transparencias. Todos estos componentes juntos crean esta especie de carta mística de juego o/y azar.</p>
+<p> </p>
+<p> </p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+</feed>
